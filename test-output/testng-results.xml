@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-20T16:31:21 IST" name="Default suite" finished-at="2026-01-20T16:31:38 IST" duration-ms="16220">
+    <groups>
+    </groups>
+    <test started-at="2026-01-20T16:31:21 IST" name="Default test" finished-at="2026-01-20T16:31:38 IST" duration-ms="16220">
+      <class name="testng.CreateEmpTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testng.CreateEmpTest@1a482e36]" started-at="2026-01-20T16:31:21 IST" name="setup" finished-at="2026-01-20T16:31:29 IST" duration-ms="7399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCreateEmployee()[pri:0, instance:testng.CreateEmpTest@1a482e36]" started-at="2026-01-20T16:31:29 IST" name="verifyCreateEmployee" finished-at="2026-01-20T16:31:37 IST" duration-ms="8553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCreateEmployee -->
+        <test-method is-config="true" signature="close()[pri:0, instance:testng.CreateEmpTest@1a482e36]" started-at="2026-01-20T16:31:37 IST" name="close" finished-at="2026-01-20T16:31:38 IST" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- testng.CreateEmpTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
